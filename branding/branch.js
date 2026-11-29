@@ -269,11 +269,11 @@
 
   /* ───────── SIGN-UP (bins, pet waste) ───────── */
   var RS = {
-    bins: { name: 'EcoWise Bin Solutions', short: 'Bin cleaning', logo: '/branding/bins-192.webp?v=6', unit: 'bins', inc: 2,
+    bins: { name: 'EcoWise Bin Solutions', short: 'Bin cleaning', logo: '/branding/bins-192.webp?v=8', unit: 'bins', inc: 2,
       plans: [{ k: 'monthly', l: 'Monthly', p: 25, x: 5, n: 'Most popular — every 4 weeks on your trash day' }, { k: 'bimonthly', l: 'Every 2 months', p: 29, x: 8 }, { k: 'quarterly', l: 'Every 3 months', p: 34, x: 10 }, { k: 'onetime', l: 'One-time clean', p: 55, x: 15, one: true }] },
-    trees: { name: 'EcoWise Lawn & Tree Service', short: 'Lawn care', logo: '/branding/trees-192.webp?v=7', unit: '¼-acre sections', inc: 1,
+    trees: { name: 'EcoWise Lawn & Tree Service', short: 'Lawn care', logo: '/branding/trees-192.webp?v=8', unit: '¼-acre sections', inc: 1,
       plans: [{ k: 'weekly', l: 'Weekly (Mar–Oct)', p: 50, x: 20, n: 'Most popular — mow, edge, trim, blow · first cut free' }, { k: 'biweekly', l: 'Every 2 weeks', p: 60, x: 25 }, { k: 'monthly', l: 'Monthly (Nov–Feb)', p: 65, x: 25, n: 'Winter visit: leaves, beds, edges' }, { k: 'onetime', l: 'One-time cut', p: 90, x: 35, one: true, n: 'Move-out, sale, event' }] },
-    petwaste: { name: 'EcoWise Pet Waste', short: 'Pet waste', logo: '/branding/petwaste-192.webp?v=6', unit: 'dogs', inc: 1,
+    petwaste: { name: 'EcoWise Pet Waste', short: 'Pet waste', logo: '/branding/petwaste-192.webp?v=8', unit: 'dogs', inc: 1,
       plans: [{ k: 'weekly', l: 'Weekly', p: 15, t: 19, x: 3, n: 'Most popular — disinfectant included' }, { k: 'twice_weekly', l: '2× per week', p: 13, t: 16, x: 3 }, { k: 'biweekly', l: 'Every 2 weeks', p: 25, t: 28, x: 4 }, { k: 'onetime', l: 'One-time cleanup', p: 95, t: 95, x: 0, one: true, n: 'Parties, move-out, home sale' }] },
   };
   function price(d, k, units, bundle) {
